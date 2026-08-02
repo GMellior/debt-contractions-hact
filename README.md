@@ -2,6 +2,8 @@
 
 Replication code for **“Computing Debt-Limit Contractions in Continuous-Time Heterogeneous-Agent Models.”**
 
+<img src="./figures/Figure1.png" alt="Figure 1" width=600>
+
 ## Run the replication
 
 Open MATLAB in the repository root and run:
