@@ -1,0 +1,8 @@
+output/*
+!output/.gitkeep
+figures/*
+!figures/.gitkeep
+*.asv
+*.m~
+.DS_Store
+Thumbs.db
