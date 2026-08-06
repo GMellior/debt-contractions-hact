@@ -117,4 +117,4 @@ src/
 - `solve_transition.m` contains the backward HJB system, the forward KFE, the on-impact welfare calculation, and time-dependent distributional statistics.
 - `inequality_stats.m` contains the nodal-mass calculations for debtor shares, Gini coefficients, and the Lorenz curve.
 - `saf.m` creates the non-uniform wealth grid that exactly hits the terminal debt limits and keeps the wealth grid step growing smoothly
-- `plot_main_v2.m` loads saved results and exports the paper figure.
+- `plot_main_v2.m` loads saved results and exports Figure 1 in the paper.
