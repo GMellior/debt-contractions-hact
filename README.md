@@ -4,6 +4,10 @@ Replication code for **“Computing Debt-Limit Contractions in Continuous-Time H
 
 <img src="./figures/Figure1.png" alt="Figure 1" width=600>
 
+# Main results
+
+This part replicates Figures 1 and 2 of the paper. The code for the online appendix is in the folder `online_appendix` (see [Online appendix](#online-appendix) below).
+
 ## Run the replication
 
 Open MATLAB in the repository root and run:
@@ -118,3 +122,19 @@ src/
 - `inequality_stats.m` contains the nodal-mass calculations for debtor shares, Gini coefficients, and the Lorenz curve.
 - `saf.m` creates the non-uniform wealth grid that exactly hits the terminal debt limits and keeps the wealth grid step growing smoothly
 - `plot_main_v2.m` loads saved results and exports Figure 1 in the paper.
+
+## Figure 2
+
+<img src="./online_appendix/figures/Fig2_paths.png" alt="Figure 2" width=800>
+
+Figure 2 is drawn by `online_appendix/paper_fig2.m` from the saved results of Section 1 of the online appendix (`online_appendix/output/section1`). Open MATLAB in the folder `online_appendix` and run:
+
+```matlab
+paper_fig2
+```
+
+It saves the figure as `online_appendix/figures/Fig2_paths.pdf` and `.png`. To recompute the results it uses, run Section 1 of the online appendix code (`SECTIONS = 1` in `run_appendix.m`).
+
+# Online appendix
+
+The folder [`online_appendix`](./online_appendix) contains the code, saved results and figures for the online appendix. Its README explains how to run each section.
