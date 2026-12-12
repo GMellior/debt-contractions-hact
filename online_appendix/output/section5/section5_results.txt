@@ -1,0 +1,32 @@
+
+Transition CEG by minimum drift, chi = 0.5 (GE, 327 time points, largest conv 1e-08)
+The terminal value is that of the steady state with S~ = 0.0001
+  S~          immediate  one-step at 8.2
+  0             0.20663          0.54077
+  2.5e-05       0.19561          0.53685
+  5e-05         0.18458          0.53292
+  0.0001        0.16252          0.52508
+  0.0002        0.11837          0.50935
+  0.0005       -0.01430          0.46195
+  0.001        -0.23616          0.38226
+  0.002        -0.68310          0.22049
+  0.005        -2.04962         -0.28399
+  0.01         -4.39975         -1.17922
+  0.02         -9.17066         -3.08222
+  0.05        -23.79936         -9.60476
+  Check, S~ = 0.0005 with its own terminal steady state: -0.01430  0.46195 (differences from the scan -1.3e-13, +8.9e-14)
+  Welfare falls as S~ rises: immediate 1, one-step at 8.2 1
+
+Table 5: transition welfare by minimum drift (rounded as in the appendix)
+  0             0.207     0.541
+  2.5e-05       0.196     0.537
+  5e-05         0.185     0.533
+  0.0001        0.163     0.525
+  0.0002        0.118     0.509
+  0.0005       -0.014     0.462
+  0.001        -0.236     0.382
+  0.002        -0.683     0.220
+  0.005        -2.050    -0.284
+  0.01         -4.400    -1.179
+  0.02         -9.171    -3.082
+  0.05        -23.799    -9.605
