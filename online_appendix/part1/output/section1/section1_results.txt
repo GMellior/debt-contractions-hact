@@ -1,0 +1,12 @@
+
+Table 1: transition CEG when the operative limit reaches -0.5 in year 10
+Path                         GE       PE
+Front-loaded               0.27    -0.73
+Linear                     0.34    -0.61
+Back-loaded                0.40    -0.49
+Preannounced one-step      0.50    -0.23
+
+Immediate contraction, chi = 0.5: GE 0.16
+Best path in the family, chi = 0.5: a = 8.125, tau = 0.000, p = 1.000, CEG = 0.5249
+Best path in the family, chi = 1.0: a = 4.250, tau = 0.000, p = 1.000, CEG = 1.0677
+Paths in Figure 1(d): smallest GE CEG 0.1259, largest PE CEG -0.0704

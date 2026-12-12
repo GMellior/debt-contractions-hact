@@ -1,0 +1,25 @@
+
+Deadline T = 3
+  Directional checks at the one-step tightening at T (GE CEG 0.37899, conv 8.3e-09, 326 intervals)
+  Advance grid points 1..k by 0.25 years: welfare change between -0.05338 and -0.00725 pp per year (largest at k = 1); 0 of 85 positive
+  Bring the whole contraction forward (k = 85): -0.05338 = direct -0.08764 + price +0.03426
+  GE finite differences: k = 85: -0.05338 vs GE -0.05339; k = 43: -0.03741 vs GE -0.03741
+  Search with the deadline (CEG on a common grid of 327 points):
+    immediate [T=3]                     dates: 3 (counts 85)  CEG 0.37899  [own grid 0.37899; 5 gradients; met gtol: 1]
+    linear over 3 years [T=3]           dates: 3 (counts 85)  CEG 0.37899  [own grid 0.37899; 3 gradients; met gtol: 1]
+    back-loaded within 3 years [T=3]    dates: 3 (counts 85)  CEG 0.37899  [own grid 0.37899; 3 gradients; met gtol: 1]
+
+Deadline T = 5
+  Directional checks at the one-step tightening at T (GE CEG 0.46300, conv 5.3e-09, 326 intervals)
+  Advance grid points 1..k by 0.25 years: welfare change between -0.03446 and -0.00566 pp per year (largest at k = 1); 0 of 85 positive
+  Bring the whole contraction forward (k = 85): -0.03446 = direct -0.06231 + price +0.02785
+  GE finite differences: k = 85: -0.03446 vs GE -0.03446; k = 43: -0.02517 vs GE -0.02516
+  Search with the deadline (CEG on a common grid of 327 points):
+    immediate [T=5]                     dates: 5 (counts 85)  CEG 0.46300  [own grid 0.46300; 5 gradients; met gtol: 1]
+    linear over 5 years [T=5]           dates: 5 (counts 85)  CEG 0.46300  [own grid 0.46300; 4 gradients; met gtol: 1]
+    back-loaded within 5 years [T=5]    dates: 5 (counts 85)  CEG 0.46300  [own grid 0.46300; 4 gradients; met gtol: 1]
+
+Table 3: one-step tightening at T, T-0.5 and T-1 (CEG on a common grid), and the largest welfare change
+from bringing part of the contraction at T forward (pp per year)
+  T = 3   0.37899  0.35170  0.32149   -0.0073
+  T = 5   0.46300  0.44535  0.42552   -0.0057

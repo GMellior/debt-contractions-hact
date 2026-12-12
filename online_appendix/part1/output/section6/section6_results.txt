@@ -1,0 +1,12 @@
+
+Welfare derivative at a* = 8.165, chi = 0.5 (time grid of Section 2, 328 points; largest GE conv 8.2e-09)
+Delay of the whole contraction (central difference, 0.25 years), pp per year
+  general equilibrium            +0.00131   (Section 2: +0.00131)
+  direct effect                  +0.03868
+  price effect                   -0.03737
+  price term from Xi_t           -0.03736
+Delays of grid points k..M by 0.25 years (k = 2..85), pp per year
+  general equilibrium (Section 2) between -0.00887 and -0.00002; negative for 84 of 84
+  direct effect between +0.00000 and +0.03191; negative for 0 of 84
+  price effect between -0.03642 and -0.00002
+Xi_t along the baseline transition: positive on 327 of 327 time intervals; between 1.69 and 3.84 pp per unit of capital per year
